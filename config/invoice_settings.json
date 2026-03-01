@@ -1,0 +1,15 @@
+{
+  "issuer": {
+    "name": "",
+    "registration_number": ""
+  },
+  "bank": {
+    "bank_name": "",
+    "branch_name": "",
+    "account_type": "普通",
+    "account_number": "",
+    "account_holder": ""
+  },
+  "tax_rate": 0.10,
+  "withholding_rate": 0.1021
+}

@@ -1,0 +1,11 @@
+請求書PDF発行手順
+
+1. Markdownを生成
+   uv run python generate.py
+
+2. PDFに変換
+   pandoc output/ファイル名.md --to html -o /tmp/invoice.html
+   weasyprint /tmp/invoice.html output/ファイル名.pdf --encoding utf-8 --stylesheet <(echo '* { font-family: "Noto Sans CJK JP", sans-serif; }')
+
+3. Markdownの確認 (任意)
+   mdv output/ファイル名.md

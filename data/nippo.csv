@@ -1,0 +1,4 @@
+date,tasks_completed,tasks_pending,issues
+2026-02-21,・Chromebook内、リファクタ,・GAS依存解除,・rules整備
+2026-02-21,・gemini-3.1への一括アップグレード,・各アプリへのgeminiAPI実装（機能追加）,・AIに任せてクリエイティブにやってもらう
+2026-02-21,・環境構築,・AI接続,・Geminiの活用
