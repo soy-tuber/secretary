@@ -97,6 +97,6 @@ else:
             "recipient_name": st.column_config.TextColumn("宛名"),
             "notes": st.column_config.TextColumn("備考"),
         },
-        use_container_width=True,
+        width="stretch",
         hide_index=True,
     )

@@ -1,3 +1,4 @@
 id,name,organization,department,position,email,phone,notes,created_at,updated_at
 1,山田太郎,株式会社ABC,営業部,部長,yamada@abc.co.jp,03-1234-5678,業界団体の理事も兼任,2026-01-15,2026-01-15
 2,佐藤花子,DEF株式会社,経営企画室,室長,sato@def.co.jp,03-9876-5432,前職はGHI商事,2026-02-01,2026-03-10
+3,テスト 太郎,テスト商事,企画部,部長,test.taro@test.co.jp,090-1111-2222,以前のプロジェクトでご一緒しました,2026-04-03,2026-04-03

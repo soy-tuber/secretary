@@ -192,7 +192,7 @@ with tab_all:
         display_df["ステータス"] = display_df["status"].map(lambda s: f"{STATUS_COLORS.get(s, '')} {s}")
         st.dataframe(
             display_df[["date", "start_time", "end_time", "ステータス", "proposed_to", "subject", "notes"]],
-            use_container_width=True,
+            width="stretch",
             column_config={
                 "date": "日付",
                 "start_time": "開始",

@@ -102,7 +102,7 @@ else:
 
     st.dataframe(
         result,
-        use_container_width=True,
+        width="stretch",
         column_config={
             "報酬(税抜)": st.column_config.NumberColumn(format="¥%d"),
             "消費税": st.column_config.NumberColumn(format="¥%d"),

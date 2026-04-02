@@ -62,6 +62,6 @@ else:
             "tasks_pending": st.column_config.TextColumn("未完了タスク", width="large"),
             "issues": st.column_config.TextColumn("課題・所感", width="large"),
         },
-        use_container_width=True,
+        width="stretch",
         hide_index=True,
     )
