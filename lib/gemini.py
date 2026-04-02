@@ -45,3 +45,22 @@ def ask_image(image_bytes: bytes, mime_type: str, prompt: str, temperature: floa
         config=types.GenerateContentConfig(temperature=temperature),
     )
     return resp.text
+
+
+def _lite_model() -> str:
+    return os.environ.get("GEMINI_LITE_MODEL", "gemini-2.0-flash-lite")
+
+
+def ask_lite(prompt: str, files: list[tuple[bytes, str]] | None = None, temperature: float = 0.7) -> str:
+    """Gemini Flash Lite でテキスト／マルチモーダル応答を返す."""
+    contents: list = []
+    if files:
+        for data, mime in files:
+            contents.append(types.Part.from_bytes(data=data, mime_type=mime))
+    contents.append(prompt)
+    resp = _client().models.generate_content(
+        model=_lite_model(),
+        contents=contents,
+        config=types.GenerateContentConfig(temperature=temperature),
+    )
+    return resp.text
